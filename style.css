@@ -98,6 +98,13 @@ figure img{
     transition: .4s;
 }
 
+.unidade ul li:hover a::after{
+    content: '→';
+    display: flex;
+    position: absolute;
+    right: 30px;
+}
+
 
 
 .unidade ul li.ativo{
