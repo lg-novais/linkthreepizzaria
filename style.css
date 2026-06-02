@@ -30,6 +30,12 @@ body{
     border-radius: 8px;
     object-fit: cover;
     transition: transform 0.4s ease;
+    opacity: .4;
+}
+
+.selecao figure img.ativo{
+    border: 2px solid #fff;
+    opacity: 1;
 }
 
 .selecao figure:hover img{
