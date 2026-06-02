@@ -35,6 +35,7 @@ body{
 
 .selecao figure img.ativo{
     border: 2px solid #fff;
+    transition: .8s;
     opacity: 1;
 }
 
